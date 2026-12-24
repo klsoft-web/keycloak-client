@@ -4,10 +4,10 @@ A PHP library that can be used to secure web applications with [Keycloak](https:
 
 See also:
 
- -  [Yii2 JWT Authentication](https://github.com/klsoft-web/yii2-jwt-auth) - The package provides a [Yii 2](https://www.yiiframework.com) authentication method based on a JWT token
- -  [Yii2 Keycloak authorization](https://github.com/klsoft-web/yii2-keycloak-authz) - The package provides Keycloak authorization for the web service APIs of [Yii 2](https://www.yiiframework.com)
- -  [Yii3 JWT Authentication](https://github.com/klsoft-web/yii3-jwt-auth) - The package provides a [Yii 3](https://yii3.yiiframework.com) authentication method based on a JWT token
- -  [Yii3 Keycloak authorization](https://github.com/klsoft-web/yii3-keycloak-authz) - The package provides Keycloak authorization for the web service APIs of [Yii 3](https://yii3.yiiframework.com)
+ -  [Yii2 JWT Authentication](https://github.com/klsoft-web/yii2-jwt-auth) - The package provides a [Yii2](https://www.yiiframework.com) authentication method based on a JWT token
+ -  [Yii2 Keycloak authorization](https://github.com/klsoft-web/yii2-keycloak-authz) - The package provides Keycloak authorization for the web service APIs of [Yii2](https://www.yiiframework.com)
+ -  [Yii3 JWT Authentication](https://github.com/klsoft-web/yii3-jwt-auth) - The package provides a [Yii3](https://yii3.yiiframework.com) authentication method based on a JWT token
+ -  [Yii3 Keycloak authorization](https://github.com/klsoft-web/yii3-keycloak-authz) - The package provides Keycloak authorization for the web service APIs of [Yii3](https://yii3.yiiframework.com)
 
 ## Requirement 
 
